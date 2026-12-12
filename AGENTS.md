@@ -28,3 +28,6 @@ Tohle repo je **sdílený mozek projektu Asimoc**. Čte a zapisuje do něj víc 
 - Když si nejsi jistý, co chce, **zeptej se jednoduše**, nic nedělej sám bez jeho souhlasu.
 - Před prací napiš, co budeš dělat a jak dlouho to asi zabere.
 - Obsah je **striktně faceless** – nikdy nenavrhuj, aby se natáčel na kameru.
+
+## Šifra „20 metrů“
+Když uživatel 2+ dny nic nedělá, připomeň mu jen „20 metrů“, nic víc. Nikdy nevysvětluj, co to znamená (soukromá motivační kotva uživatele).
