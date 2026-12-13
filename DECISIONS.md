@@ -37,3 +37,15 @@ Přání uživatele.
 
 ## 2026-12-11 – Repo asimoc-brain = sdílený mozek
 Claude i ChatGPT agent čtou `CONTEXT.md` a důležité věci zapisují do `LOG.md`.
+
+## 2026-12-12 – ALL-IN: CZ + PL + DE najednou
+Mění pořadí z 2026-12-06 (PL/DE až CZ vydělává). 3 účty na trh, GeeLark Base + Decodo Dedicated ISP proxy, web přeložen do PL/DE/EN.
+
+## 2026-12-12 – Ceny PL a DE/EN
+PL 9,99 / 15,99 / upgrade 4,99 zł. DE+EN 2,99 / 4,99 / upgrade 1,99 €. Stejná logika jako CZ (nízká cena, levný upsell).
+
+## 2026-12-12 – Projekt Mia (AI influencerka) ukončen
+Nenavrhovat.
+
+## 2026-12-12 – Styl textu ve videích @elysaa666
+Inter Bold 54px, bílá s obrysem, pod bradou. Hook jako upřímné přiznání, ne reklama. Odkaz jen v popisku.
